@@ -1,5 +1,9 @@
 # Speech Practice Tool for Language Learning
 
+NOTE: This tool was created for the smarterGerman language learning platform and as such I will not host the entire code base here but only an exapmle lesson. Language learners may use this as a base to adjust to their own language learning. This code is adaptable to all languages. This repo is demonstrated for the German language learning.
+
+![Start Screen](/screenshots/startscreen.png)
+![Example Lesson](/screenshots/example.png)
 A browser-based speech practice tool designed for language learners, built with vanilla JavaScript, HTML, and CSS using the Web Speech API.  
 The application focuses on spoken interaction, pronunciation accuracy, and conversational flow rather than typing.
 
